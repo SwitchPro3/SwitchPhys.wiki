@@ -12,4 +12,4 @@
 * [AC Brakes Estimator](https://docs.google.com/spreadsheets/d/129Tgpm9g2PkopyytZmpoXbS5tzOmjjfdmTH4mVDgYe4/edit?gid=925036128#gid=925036128)
 * [Braking Torque Estimator](https://docs.google.com/spreadsheets/d/197rpIezhpDF5xGpVzAnijfTvA2F7lRCfBYpF3K3gBko/edit?gid=0#gid=0)
 ### Tyres
-* [Tyre Helper](https://docs.google.com/spreadsheets/d/1w4Edet_aYOOK6qXlh5zsssx9qGAa3W8H8kVqArO4Cd8/edit?gid=1707880443#gid=1707880443)
+* [Tyre Helper](https://docs.google.com/spreadsheets/d/1yTVyqFZ1NUlHHCuY-zbzcpewyl3KVBEkHfdiOYO-mrI/edit?usp=sharing)
