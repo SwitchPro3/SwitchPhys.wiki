@@ -6,10 +6,10 @@
 * [Simple Torsion calculator](https://docs.google.com/spreadsheets/d/1nAJ5EpxBdbT0Tg4M2BoWxYWW9B0EsAIwKuiDK2jmvVA/edit?gid=0#gid=0)
 * [Powersteering Helper](https://docs.google.com/spreadsheets/d/1rxcm0_kywZCC5jJmtVT_1wDmuf6inorKod4PME3zoF4/edit?gid=0#gid=0)
 ### Drivetrain
-* [Engine Helper](https://docs.google.com/spreadsheets/d/1yTVyqFZ1NUlHHCuY-zbzcpewyl3KVBEkHfdiOYO-mrI/edit?gid=1827868188#gid=1827868188)
+* [Engine Helper](https://docs.google.com/spreadsheets/d/1c3-AY_5TZSWq_87FcQ7p-lcCMsi9LEiEJpUlvoa6l0g/edit?gid=1502873000#gid=1502873000)
 * [Clutch Calculator](https://docs.google.com/spreadsheets/d/1hRLcWM_ad0bygeZAJYTgypXPoerXbPGaOEo5xFWRA7Y/edit?gid=0#gid=0)
 ### Brakes
 * [AC Brakes Estimator](https://docs.google.com/spreadsheets/d/129Tgpm9g2PkopyytZmpoXbS5tzOmjjfdmTH4mVDgYe4/edit?gid=925036128#gid=925036128)
 * [Braking Torque Estimator](https://docs.google.com/spreadsheets/d/197rpIezhpDF5xGpVzAnijfTvA2F7lRCfBYpF3K3gBko/edit?gid=0#gid=0)
 ### Tyres
-* [Tyre Helper](https://docs.google.com/spreadsheets/d/1yTVyqFZ1NUlHHCuY-zbzcpewyl3KVBEkHfdiOYO-mrI/edit?usp=sharing)
+* [Tyre Helper](https://docs.google.com/spreadsheets/d/1yTVyqFZ1NUlHHCuY-zbzcpewyl3KVBEkHfdiOYO-mrI/edit?gid=1827868188#gid=1827868188)
