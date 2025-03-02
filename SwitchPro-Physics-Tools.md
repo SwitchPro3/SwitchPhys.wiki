@@ -9,7 +9,7 @@
 * [Engine Helper](https://docs.google.com/spreadsheets/d/1c3-AY_5TZSWq_87FcQ7p-lcCMsi9LEiEJpUlvoa6l0g/edit?gid=1502873000#gid=1502873000)
 * [Clutch Calculator](https://docs.google.com/spreadsheets/d/1hRLcWM_ad0bygeZAJYTgypXPoerXbPGaOEo5xFWRA7Y/edit?gid=0#gid=0)
 ### Brakes
-* [AC Brakes Estimator](https://docs.google.com/spreadsheets/d/129Tgpm9g2PkopyytZmpoXbS5tzOmjjfdmTH4mVDgYe4/edit?gid=925036128#gid=925036128)
-* [Braking Torque Estimator](https://docs.google.com/spreadsheets/d/1e0TY7J-w933agPnISzN9hzSfySI92IrwyY-noK_OuSM/edit?usp=sharing)
+* [AC Brakes Estimator](https://docs.google.com/spreadsheets/d/1e0TY7J-w933agPnISzN9hzSfySI92IrwyY-noK_OuSM/edit?usp=sharing)
+* [Braking Torque Estimator](https://docs.google.com/spreadsheets/d/197rpIezhpDF5xGpVzAnijfTvA2F7lRCfBYpF3K3gBko/edit?usp=sharing)
 ### Tyres
 * [Tyre Helper](https://docs.google.com/spreadsheets/d/1yTVyqFZ1NUlHHCuY-zbzcpewyl3KVBEkHfdiOYO-mrI/edit?gid=1827868188#gid=1827868188)
